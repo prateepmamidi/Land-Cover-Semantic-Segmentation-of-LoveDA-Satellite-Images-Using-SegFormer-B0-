@@ -1,0 +1,1 @@
+# Land-Cover-Semantic-Segmentation-of-LoveDA-Satellite-Images-Using-SegFormer-B0-
